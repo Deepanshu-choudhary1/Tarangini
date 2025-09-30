@@ -143,14 +143,9 @@ export default function Register() {
       users.push(form);
       localStorage.setItem("users", JSON.stringify(users));
 
-      // // Store fake token and role for non-admin users
-      // if (form.role === "admin") {
-      //   navigate("/admin");
-      // } else {
-      //   localStorage.setItem("token", "fake-jwt-token");
-      //   localStorage.setItem("role", form.role);
-      //   navigate("/community");
-      // }
+      // ✅ Redirect to login after successful registration
+      alert("Registration successful! Please log in.");
+      navigate("/login");
 
       setLoading(false);
     }, 800); // simulate network delay
@@ -219,4 +214,5 @@ export default function Register() {
     </div>
   );
 }
+
 

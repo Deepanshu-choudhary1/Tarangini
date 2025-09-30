@@ -87,7 +87,7 @@ export default function Login() {
 
         // Redirect based on role
         if (user.role === "admin") navigate("/admin");
-        else navigate("/community");
+        else navigate("/");
       } else {
         alert("Invalid email or password");
       }
